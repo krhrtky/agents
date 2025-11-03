@@ -1,0 +1,47 @@
+{
+  "name": "pbi-task-management",
+  "owner": {
+    "name": "Task Management Team",
+    "email": "contact@example.com",
+    "url": "https://github.com/yourusername/agents"
+  },
+  "metadata": {
+    "description": "GitHub Issue-based Product Backlog Item (PBI) task management system with refinement workflow",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pbi-task-manager",
+      "source": "plugins/pbi-task-manager",
+      "description": "Comprehensive task management system integrating GitHub Issues with structured refinement and execution workflows",
+      "version": "1.0.0",
+      "author": {
+        "name": "Task Management Team",
+        "url": "https://github.com/yourusername"
+      },
+      "homepage": "https://github.com/yourusername/agents",
+      "repository": "https://github.com/yourusername/agents.git",
+      "license": "MIT",
+      "keywords": [
+        "task-management",
+        "github-issues",
+        "pbi",
+        "refinement",
+        "agile",
+        "workflow",
+        "project-management"
+      ],
+      "category": "project-management",
+      "strict": true,
+      "commands": [
+        "commands/task-refine.md",
+        "commands/task-next.md",
+        "commands/task-status.md",
+        "commands/task-list.md",
+        "commands/task-sync.md"
+      ],
+      "agents": [],
+      "skills": []
+    }
+  ]
+}
