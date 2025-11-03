@@ -43,6 +43,32 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **カテゴリ依存チェーン**: Setup→Models→Services→UI→Tests（前カテゴリ完了後に次が実行可能）
 
+### Sub-agent統合
+
+`.claude/agents/task-executor.md`でTDDサイクル実行を支援：
+
+**重要**: スラッシュコマンドからSub-agentを直接起動することはできません。以下の方法で使用します：
+
+#### 使用方法
+
+```bash
+# 1. /task-specで仕様策定とタスク生成
+/task-spec "ユーザー認証機能を実装したい"
+
+# 2. 通常の会話でSub-agentに委任
+> task-executor agentを使って、tasks/pbi-auth/todo-setup-1.md を実装してください
+
+# または自動委任
+> tasks/pbi-auth/todo-setup-1.md のタスクを実装してください
+```
+
+#### Task Executor Agentの特徴
+
+- **TDDサイクル**: Red（異常系優先）→ Green（最小実装）→ Refactor
+- **認知バイアス除去**: 正常:異常:エッジ = 2:5:3 の比率厳守
+- **最小コンテキスト**: specs.md + タスクファイル + テストファイルのみ
+- **自動記録**: tests/tdd-log.mdにRed→Green遷移を記録
+
 ## コマンド開発・修正時の注意
 
 ### コマンドファイルの構造

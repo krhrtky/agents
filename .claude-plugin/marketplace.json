@@ -35,12 +35,15 @@
       "strict": true,
       "commands": [
         "commands/task-refine.md",
+        "commands/task-spec.md",
         "commands/task-next.md",
         "commands/task-status.md",
         "commands/task-list.md",
         "commands/task-sync.md"
       ],
-      "agents": [],
+      "agents": [
+        "agents/task-executor.md"
+      ],
       "skills": []
     }
   ]
