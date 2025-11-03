@@ -35,7 +35,7 @@ wshobson/agents のpluginアーキテクチャを使用する場合：
 
 ```bash
 # 1. Marketplace追加
-/plugin marketplace add https://github.com/yourusername/agents
+/plugin marketplace add https://github.com/krhrtky/agents
 
 # 2. Plugin インストール
 /plugin install pbi-task-manager
@@ -47,7 +47,7 @@ wshobson/agents のpluginアーキテクチャを使用する場合：
 
 ```bash
 # 1. リポジトリをクローン
-git clone https://github.com/yourusername/agents.git
+git clone https://github.com/krhrtky/agents.git
 cd agents
 
 # 2. プロジェクトディレクトリにコマンドをコピー
@@ -67,7 +67,7 @@ cp -r .claude-plugin /path/to/your/project/
 cd /path/to/your/project
 
 # Submodule追加
-git submodule add https://github.com/yourusername/agents.git .claude-plugins/pbi-task-manager
+git submodule add https://github.com/krhrtky/agents.git .claude-plugins/pbi-task-manager
 
 # コマンドをシンボリックリンク
 ln -s .claude-plugins/pbi-task-manager/plugins/pbi-task-manager/commands/* .claude/commands/
@@ -157,7 +157,7 @@ gh repo view
 
 ```bash
 /plugin uninstall pbi-task-manager
-/plugin marketplace remove https://github.com/yourusername/agents
+/plugin marketplace remove https://github.com/krhrtky/agents
 ```
 
 ### 直接コピーの場合
@@ -191,4 +191,4 @@ rm .claude/commands/task-*.md
 
 ## サポート
 
-問題が発生した場合は、[Issue](https://github.com/yourusername/agents/issues)を作成してください。
+問題が発生した場合は、[Issue](https://github.com/krhrtky/agents/issues)を作成してください。

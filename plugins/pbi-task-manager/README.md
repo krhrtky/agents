@@ -53,7 +53,7 @@ Setup → Models → Services → UI → Tests
 
 ```bash
 # Marketplace追加
-/plugin marketplace add https://github.com/yourusername/agents
+/plugin marketplace add https://github.com/krhrtky/agents
 
 # Plugin インストール
 /plugin install pbi-task-manager

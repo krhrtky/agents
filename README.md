@@ -25,7 +25,7 @@ Product Backlog Item（PBI）のリファインメント、タスク分解、実
 
 ```bash
 # 1. Marketplace追加
-/plugin marketplace add https://github.com/yourusername/agents
+/plugin marketplace add https://github.com/krhrtky/agents
 
 # 2. Plugin インストール
 /plugin install pbi-task-manager
@@ -191,4 +191,4 @@ Issue、Pull Request歓迎。
 
 ## サポート
 
-問題が発生した場合は、[Issue](https://github.com/yourusername/agents/issues)を作成してください。
+問題が発生した場合は、[Issue](https://github.com/krhrtky/agents/issues)を作成してください。
